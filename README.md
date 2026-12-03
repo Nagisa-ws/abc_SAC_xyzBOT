@@ -9,6 +9,11 @@ pineapple harvesting through flexible leaves.**
 
 ---
 
+
+https://github.com/user-attachments/assets/4b37fa9a-6ef2-4d9d-b77d-dd8d8bff71db
+
+
+
 ## Abstract
 
 This project trains a 6-DoF **Universal Robots UR10e** arm with a parallel gripper in the **MuJoCo** physics simulator
